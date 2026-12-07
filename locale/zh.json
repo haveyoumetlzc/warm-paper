@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "暖中性 · Claude 皮肤",
+    "description": "把 Web GUI 换成 Claude 的设计系统：Anthropic 的象牙白、羊皮纸、陶土与暖炭灰配色，内置 Instrument Sans 界面字体与 Source Serif 4 衬线大标题（48px/半粗，中文走宋体加粗），并叠加一层丝滑动效（全局重新配速、消息入场、首页编排、菜单与输入框动效），浅色深色都覆盖。启用后刷新一次；在插件页关闭并刷新即可移除。"
+  }
+}

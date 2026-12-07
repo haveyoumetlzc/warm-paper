@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# DSH 检查点插件在工作区里留下的空快照仓库（不是本仓库的内容）
+warm-paper/
